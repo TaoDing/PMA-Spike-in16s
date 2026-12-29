@@ -13,7 +13,7 @@ The study asks how two steps affect estimates of bacterial community composition
 | SPIKE | No | Yes |
 | PMA+SPIKE | Yes | Yes |
 
-The analyses cover synthetic bacterial communities, saliva, fecal samples and bronchoalveolar lavage (BAL) samples. They evaluate PMA treatment, spike-in recovery, agreement with quantitative PCR (qPCR), and differences between paired untreated and PMA-treated samples. Clinical analyses include receiver operating characteristic (ROC) curves for healthy controls (HC) and patients with lower respiratory tract infection (LRTI).
+The analyses cover synthetic bacterial communities, saliva, fecal samples and bronchoalveolar lavage (BAL) samples. We evaluate PMA treatment, spike-in recovery, agreement with quantitative PCR (qPCR), and differences between paired untreated and PMA-treated samples. Clinical analyses include receiver operating characteristic (ROC) curves for healthy controls (HC) and patients with lower respiratory tract infection (LRTI).
 
 ## Analysis modules
 
